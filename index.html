@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teeinblue AI – page layout (wireframe v1)</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#1a1a1a;background:#fff;line-height:1.5}
+.wrap{max-width:1296px;margin:0 auto;padding:0 32px}
+section{padding:72px 0;border-top:1px solid #ececec}
+section.alt{background:#fff}
+.note{max-width:1160px;margin:0 auto 32px;padding:14px 18px;border:1px dashed #9aa4b2;border-radius:10px;background:#f4f6f9;font-size:14px;color:#333}
+.note b{display:block;font-size:15px;margin-bottom:4px;color:#111}
+.note p{margin:2px 0}
+.note .k{color:#6b7280;font-weight:600}
+.box{background:#e6e6e6;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#666;font-size:13px;text-align:center;padding:12px}
+.line{height:12px;background:#dcdcdc;border-radius:6px;margin:8px 0}
+.t{font-weight:700;color:#111;margin:0}
+.h1{font-size:clamp(30px,4.5vw,52px);line-height:1.15}
+.h2{font-size:clamp(24px,3vw,34px);line-height:1.2}
+.h3{font-size:20px;line-height:1.3}
+.muted{color:#666;margin:8px 0 0}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none}
+html{scroll-behavior:smooth}
+.hbtns{margin:32px 0 0;display:flex;flex-wrap:wrap;justify-content:center;gap:12px}.btn.ghost{background:#fff}#where{scroll-margin-top:16px}
+.btn.dark{background:#111;color:#fff}.btn.ghost{border:1px solid #111;color:#111}
+.chip{display:inline-block;padding:8px 14px;border:1px solid #d0d0d0;border-radius:999px;font-size:14px;background:#fff;color:#333}
+.grid{display:grid;gap:20px}
+.c2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.c3{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.c4{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.card{border:1px solid #e3e3e3;border-radius:14px;padding:22px;background:#fff}
+.row{display:flex;flex-wrap:wrap;gap:40px;align-items:center;margin-top:48px}
+.row>div{flex:1 1 380px;min-width:0}
+.row.rev{flex-direction:row-reverse}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}
+.tab{padding:8px 16px;border-radius:999px;background:#ececec;font-size:14px;color:#333}
+.tab.on{background:#111;color:#fff}
+details{border-bottom:1px solid #e3e3e3;padding:16px 0}
+summary{font-weight:600;cursor:pointer}
+.center{text-align:center}
+@media (max-width:600px){.wrap{padding:0 20px}}
+</style>
+</head>
+<body><div style="background:#f3f3f3;border-bottom:1px solid #e0e0e0;color:#555;font:13px/1.5 -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;padding:10px 20px;text-align:center">Teeinblue AI landing page — wireframe nháp (18/12/2026). Khung xám = chỗ đặt ảnh/video thật. Chữ trong [ngoặc vuông] = chờ xác nhận. Bấm thử các tab, thẻ Actions và câu hỏi FAQ.</div>
+
+
+<!-- 01 HERO + 02 PROMOTION VIDEO: one pinned scene. Scroll: text fades out, then the video fades in and plays -->
+<section class="scene" id="video" style="border-top:0;padding:0">
+<div class="scene-pin">
+<div class="arcs" aria-hidden="true"><i style="--s:62vw"></i><i style="--s:92vw"></i><i style="--s:124vw"></i><i style="--s:158vw"></i></div>
+<div class="scene-text" id="scene-text">
+<div class="wrap center">
+<span style="display:inline-flex;align-items:center;gap:8px;border:1px solid #d6d6d6;border-radius:10px;padding:6px 14px;font-size:14px;color:#333;background:#fff"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2" aria-hidden="true"><path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2z"/></svg>Teeinblue AI</span>
+<p class="t" style="margin:28px auto 0;max-width:1160px;font-size:clamp(36px,5.6vw,76px);line-height:1.08;letter-spacing:-0.02em">The AI product personalizer<br>that gets you business-ready</p>
+<p class="muted" style="max-width:620px;margin:28px auto 0;font-size:18px">Create artworks, launch and update campaigns, manage your stores and orders, just by asking. Use it in the Teeinblue portal or in the AI assistant you already work with.</p>
+<p class="hbtns"><a class="btn dark" href="https://portal.teeinblue.com" target="_blank" rel="noopener">Try Teeinblue AI</a><a class="btn ghost" href="https://support.teeinblue.com/en/article/ai-assistant-mcp-19od9li/" target="_blank" rel="noopener">Connect your AI assistant</a></p>
+</div>
+</div>
+<div class="scene-video" id="scene-video">
+<div class="vbox" id="vbox">
+<div class="vinner"><span id="vstate">▶ Teeinblue AI promotion video</span><span style="font-size:12px;color:#888">plays by itself (muted) · click for sound</span>
+<div class="vbar"><i id="vprog"></i></div></div>
+</div>
+</div>
+<p class="scroll-hint" id="scroll-hint" aria-hidden="true">Scroll ↓</p>
+</div>
+</section>
+<style>
+.scene{height:260vh;position:relative}
+.scene-pin{position:sticky;top:0;height:100vh;overflow:hidden}
+.arcs{position:absolute;inset:0;pointer-events:none}
+.arcs i{position:absolute;left:50%;top:58%;width:var(--s);height:var(--s);transform:translate(-50%,-50%);border-radius:50%;box-shadow:inset 0 0 60px rgba(0,0,0,.05);border:1px solid #ececec}
+.scene-text,.scene-video{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.scene-video{opacity:0;pointer-events:none}
+.vbox{width:min(1232px,calc(100% - 64px));aspect-ratio:16/9;max-height:calc(100vh - 96px);background:#e6e6e6;border-radius:20px;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.vinner{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:15px;color:#555;width:60%}
+.vbar{width:100%;height:4px;background:#d0d0d0;border-radius:2px;margin-top:10px;overflow:hidden}
+.vbar i{display:block;height:100%;width:0;background:#111}
+.scroll-hint{position:absolute;left:0;right:0;bottom:24px;text-align:center;font-size:13px;color:#888;margin:0}
+@media (prefers-reduced-motion:reduce){.scene{height:auto}.scene-pin{position:relative;height:auto;overflow:hidden;padding:96px 0 48px}.scene-text,.scene-video{position:relative;inset:auto;opacity:1 !important;transform:none !important;pointer-events:auto}.scene-video{margin-top:48px}.scroll-hint{display:none}}
+</style>
+<script>
+(function(){
+var sec=document.querySelector('.scene'),txt=document.getElementById('scene-text'),vid=document.getElementById('scene-video'),box=document.getElementById('vbox'),
+ st=document.getElementById('vstate'),pr=document.getElementById('vprog'),hint=document.getElementById('scroll-hint');
+var still=window.matchMedia('(prefers-reduced-motion: reduce)'),playing=false,t0=0,raf=null,elapsed=0,manualPause=false;
+function clamp(x){return Math.min(1,Math.max(0,x));}
+function tick(ts){ if(!playing) return; elapsed+=(ts-(t0||ts)); t0=ts; pr.style.width=((elapsed/60000)%1*100)+'%'; raf=requestAnimationFrame(tick); }
+function setPlay(on){ if(on===playing) return; playing=on; st.textContent=on?'\u275a\u275a Playing: Teeinblue AI promotion video':'\u25b6 Teeinblue AI promotion video'; if(on){t0=0;raf=requestAnimationFrame(tick);} else cancelAnimationFrame(raf); }
+function onScroll(){
+ if(still.matches){ setPlay(false); return; }
+ var r=sec.getBoundingClientRect(), vh=window.innerHeight, total=sec.offsetHeight-vh;
+ var p=clamp(-r.top/total);
+ var tOut=clamp(p/0.3);                 /* text: gone by 30% */
+ var vIn=clamp((p-0.25)/0.3);           /* video: in from 25% to 55% */
+ txt.style.opacity=1-tOut; txt.style.transform='translateY('+(-40*tOut)+'px) scale('+(1-0.04*tOut)+')';
+ txt.style.pointerEvents=tOut>0.5?'none':'auto';
+ vid.style.opacity=vIn; vid.style.transform='scale('+(0.88+0.12*vIn)+')'; vid.style.pointerEvents=vIn>0.5?'auto':'none';
+ hint.style.opacity=1-clamp(p/0.1);
+ var inView=r.bottom>vh*0.3 && r.top<vh*0.5;
+ setPlay(!manualPause && vIn>0.6 && inView);
+}
+window.addEventListener('scroll',onScroll,{passive:true}); window.addEventListener('resize',onScroll);
+box.addEventListener('click',function(){ manualPause=playing; setPlay(!playing); });
+still.addEventListener('change',function(){ txt.style.cssText=''; vid.style.cssText=''; onScroll(); });
+onScroll();
+})();
+</script>
+
+<!-- 03 CHAT DEMO -->
+<section style="padding-bottom:72px">
+<div class="wrap center">
+<p style="margin:0;font-size:13px;font-weight:600;color:#666;letter-spacing:.12em">USE CASES</p>
+<p class="t h2" style="margin-top:14px">Teeinblue AI doesn’t just answer.<br>It gets the work done.</p>
+<p class="muted" style="max-width:600px;margin:12px auto 0">Talk to it like you’d ask your team, in any language you work in. No step-by-step setup. No clicking through every setting.</p>
+</div>
+<div class="gtabs" role="tablist" aria-label="Teeinblue AI use cases">
+<button class="gt" role="tab" data-i="0">Artwork &amp; personalized campaign<i></i></button>
+<button class="gt" role="tab" data-i="1">One design, multiple print areas<i></i></button>
+<button class="gt" role="tab" data-i="2">Localize for another market<i></i></button>
+<button class="gt" role="tab" data-i="3">Manage orders<i></i></button>
+<button class="gt" role="tab" data-i="4">Know your business<i></i></button>
+</div>
+<div class="gpanel"><p class="ghead" id="ghead"></p><p class="gdesc" id="gdesc"></p></div>
+<div class="stage">
+<div class="pbox"><div class="pbox-l"><p class="pbox-k">Prompt</p><p class="pbox-t" id="ptext"></p></div><button type="button" class="pcopy" id="pcopy">Copy prompt</button></div>
+<div class="win">
+<div class="winbar"><span></span><span></span><span></span><em>Teeinblue AI</em></div>
+<div class="convo" id="convo" aria-live="polite"></div>
+<div class="composer">
+<div class="inputfake"><span id="demo-in">Ask Teeinblue AI…</span><span class="send" aria-hidden="true">↑</span></div>
+</div>
+</div>
+</div>
+</section>
+<style>
+.stage{margin-top:20px;padding:0 32px}
+.pbox{max-width:1232px;margin:0 auto 16px;box-sizing:border-box;display:flex;align-items:center;gap:16px;background:#f4f4f4;border-radius:12px;padding:14px 14px 14px 18px}
+.pbox-l{flex:1;min-width:0}
+.pbox-k{margin:0;font-size:12px;font-weight:600;color:#777}
+.pbox-t{margin:4px 0 0;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14px;color:#111;line-height:1.5}
+.pcopy{flex:none;border:1px solid #d0d0d0;background:#fff;border-radius:999px;font:inherit;font-size:14px;font-weight:600;color:#111;padding:8px 16px;cursor:pointer}
+.pcopy:hover{border-color:#111}
+@media (max-width:700px){.pbox{flex-direction:column;align-items:stretch}.pcopy{align-self:flex-start}}
+.win{max-width:1232px;margin:0 auto;background:#fff;border-radius:18px;box-shadow:0 24px 60px rgba(0,0,0,.18);overflow:hidden;display:flex;flex-direction:column;height:640px}
+.winbar{display:flex;align-items:center;gap:6px;padding:12px 16px;border-bottom:1px solid #eee;font-size:12px;color:#888;flex:none}
+.winbar span{width:10px;height:10px;border-radius:50%;background:#ddd}.winbar em{font-style:normal;margin-left:8px}
+.convo{flex:1;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;gap:14px;padding:24px max(24px,calc((100% - 760px)/2))}
+.msg-me{align-self:flex-end;max-width:80%;background:#1f1f1f;color:#fff;padding:10px 16px;border-radius:16px;font-size:15px}
+.ai{display:flex;flex-direction:column;gap:10px;max-width:100%}
+.ai-name{font-size:12px;font-weight:700;color:#111}
+.steps{list-style:none;margin:0;padding:12px 14px;border:1px solid #eee;border-radius:12px;background:#fafafa;display:flex;flex-direction:column;gap:6px;font-size:13px;color:#555}
+.steps li{display:flex;gap:8px;align-items:center}
+.steps li .ic{width:16px;height:16px;border-radius:50%;border:2px solid #bbb;flex:none;box-sizing:border-box}
+.steps li.done .ic{border:0;background:#111;color:#fff;font-size:10px;display:flex;align-items:center;justify-content:center}
+.steps li.done .ic::after{content:"✓"}
+.ai-text{font-size:15px;color:#222;margin:0}
+.res{display:grid;gap:10px}
+.res .box{min-height:150px}
+.fade{animation:fadein .35s ease both}
+@keyframes fadein{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.composer{flex:none;border-top:1px solid #eee;padding:14px max(24px,calc((100% - 760px)/2)) 18px;display:flex;flex-direction:column;gap:10px;background:#fff}
+.gtabs{max-width:1296px;margin:40px auto 0;padding:0 32px;display:grid;grid-auto-flow:column;grid-auto-columns:auto;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid #e3e3e3}
+.gt{white-space:nowrap}
+.gt{position:relative;background:none;border:0;font:inherit;font-size:17px;line-height:1.3;color:#888;padding:16px 10px;cursor:pointer}
+.gt:hover{color:#333}
+.gt.on{color:#111}
+.gt i{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:#111}
+.gt.on i{animation:gfill 8s linear forwards}
+.gt.on.paused i{animation-play-state:paused}
+@keyframes gfill{from{width:0}to{width:100%}}
+.gpanel{max-width:1296px;margin:36px auto 0;padding:0 32px;box-sizing:border-box}
+.ghead{margin:0;font-size:clamp(24px,2.6vw,32px);line-height:1.2;font-weight:700;color:#111}
+.gdesc{max-width:620px;margin:12px 0 0;color:#555;font-size:17px;min-height:3em}
+@media (max-width:700px){.gpanel{padding:0 20px}.gtabs{padding:0 20px;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(170px,1fr);overflow-x:auto}.gt{font-size:15px}}
+@media (prefers-reduced-motion:reduce){.gt.on i{animation:none;width:100%}}
+.inputfake{display:flex;align-items:center;justify-content:space-between;gap:8px;border:1px solid #d6d6d6;border-radius:14px;padding:10px 10px 10px 16px;font-size:15px;color:#aaa;min-height:48px}
+.inputfake.typing{color:#222}
+.send{flex:none;width:30px;height:30px;border-radius:50%;background:#111;color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px}
+@media (max-width:700px){.win{height:auto;min-height:620px}.stage{padding:0 20px 40px}@media (prefers-reduced-motion:reduce){.fade{animation:none}}
+</style>
+<script>
+(function(){
+var D=[
+ {q:'Create personalized designs from my 3D people, dog and cat Clipart.',steps:['Opened your 3D Clipart: people, dogs and cats','Built the artworks and layers','Added options for each person and pet','Rendered previews'],a:'Done. Your designs are ready, with options your customers can pick for each person and pet.',res:['Design 1','Design 2','Design 3'],d:'Turn the Clipart you already have into personalized designs, with options for your customers.'},
+ {q:'Put my Dog Dad ornament design on a mug, a T-shirt and a poster.',steps:['Found the mug, T-shirt and poster in your account','Fit the design to each print area','Created the mockups'],a:'Added the 3 products, with mockups ready to use.',res:['Mug mockup','T-shirt mockup','Poster mockup'],d:'Fit one design to the products already in your account, each in the right print area.'},
+ {q:'Copy my Dog Dad campaign to my German store and translate it.',steps:['Copied the campaign and its artwork','Translated the design text','Translated the form and options'],a:'Your German campaign is ready to review.',res:['German campaign preview'],d:'Copy a campaign to a store in another market and translate its text.'},
+ {q:'Check today\u2019s orders and get the print files ready.',steps:['Found today\u2019s orders','Checked each order design','Prepared the print files'],a:'All orders checked. Your print files are ready to download.',res:['Order list + print files'],d:'Check new orders and get the print files ready for production.'},
+ {q:'Which campaigns got the most orders last week?',steps:['Pulled last week\u2019s orders','Grouped them by campaign','Ranked by number of orders'],a:'Here are your top campaigns by orders last week.',res:['Top campaigns by orders'],d:'Ask about your orders and products, and get clear answers from your own Teeinblue data.'}
+];
+var convo=document.getElementById('convo'),sps=[].slice.call(document.querySelectorAll('.gt')),desc=document.getElementById('gdesc'),ptext=document.getElementById('ptext'),pcopy=document.getElementById('pcopy'),head=document.getElementById('ghead'),inp=document.getElementById('demo-in'),box=inp.parentNode;
+var i=0,timers=[],loopT=null,paused=false,still=window.matchMedia('(prefers-reduced-motion: reduce)');
+function later(fn,ms){timers.push(setTimeout(fn,ms));}
+function clearAll(){timers.forEach(clearTimeout);timers=[];}
+function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e;}
+function run(n,fast){
+ clearAll(); i=n; convo.innerHTML=''; inp.textContent='Ask Teeinblue AI\u2026'; box.classList.remove('typing');
+ sps.forEach(function(p,k){p.classList.remove('on','paused');void p.offsetWidth;p.classList.toggle('on',k===n);p.setAttribute('aria-selected',k===n);}); desc.textContent=D[n].d; head.textContent=sps[n].textContent; var gt=sps[n].parentNode; if(gt.scrollWidth>gt.clientWidth){gt.scrollTo({left:sps[n].offsetLeft-gt.offsetLeft-(gt.clientWidth-sps[n].offsetWidth)/2,behavior:'smooth'});} ptext.textContent=D[n].q; pcopy.textContent='Copy prompt';
+ var d=D[n], instant=still.matches, t=0, step=instant?0:(fast?260:520);
+ function sendMsg(){
+  inp.textContent='Ask Teeinblue AI\u2026'; box.classList.remove('typing');
+  convo.appendChild(el('div','msg-me fade',d.q));
+  var ai=el('div','ai fade'); ai.appendChild(el('div','ai-name','Teeinblue AI'));
+  var ul=el('ul','steps'); d.steps.forEach(function(s){var li=el('li');li.appendChild(el('span','ic'));li.appendChild(el('span',null,s));ul.appendChild(li);});
+  ai.appendChild(ul); convo.appendChild(ai);
+  var lis=ul.children, k=0;
+  [].forEach.call(lis,function(li,j){ later(function(){li.classList.add('done');}, instant?0:step*(j+1)); });
+  later(function(){
+   ai.appendChild(el('p','ai-text fade',d.a));
+   var g=el('div','res fade'); g.style.gridTemplateColumns='repeat('+d.res.length+',minmax(0,1fr))';
+   d.res.forEach(function(r){g.appendChild(el('div','box',r));}); ai.appendChild(g);
+  }, instant?0:step*(lis.length+1));
+ }
+ if(instant||fast){sendMsg();return;}
+ var c=0; box.classList.add('typing'); inp.textContent='';
+ (function type(){ c++; inp.textContent=d.q.slice(0,c); if(c<d.q.length) later(type,26); else later(sendMsg,350); })();
+}
+function loop(){clearInterval(loopT); if(still.matches) return; loopT=setInterval(function(){ if(!paused) run((i+1)%D.length); },8000);}
+sps.forEach(function(p,k){p.addEventListener('click',function(){run(k,true);loop();});});
+pcopy.addEventListener('click',function(){var t=D[i].q;function ok(){pcopy.textContent='Copied';setTimeout(function(){pcopy.textContent='Copy prompt';},1600);}
+ if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(ok,fb);}else fb();
+ function fb(){var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');ok();}catch(e){}document.body.removeChild(a);}});
+var pb=document.querySelector('.pbox');
+pb.addEventListener('mouseenter',function(){paused=true;sps[i].classList.add('paused');});
+pb.addEventListener('mouseleave',function(){paused=false;sps[i].classList.remove('paused');loop();});
+var win=document.querySelector('.win');
+win.addEventListener('mouseenter',function(){paused=true;sps[i].classList.add('paused');});
+win.addEventListener('mouseleave',function(){paused=false;sps[i].classList.remove('paused');loop();});
+still.addEventListener('change',function(){run(i,true);loop();});
+run(0); loop();
+})();
+</script>
+
+<!-- PROOF: Zapier-style, compact -->
+<section class="proof">
+<div class="wrap">
+<p class="t h2" style="margin:0 0 24px">No AI hype. <span style="color:#9a9a9a">Just the work Teeinblue AI gets done.</span></p>
+<div class="pgrid">
+<div class="pbig"><p class="pnum big">[X]M+</p><p class="pcap">tasks done by Teeinblue AI for sellers</p></div>
+<div class="psmall">
+<div class="pcell"><p class="pnum">[X]</p><p class="pcap">campaigns set up or updated with Teeinblue AI</p></div>
+<div class="pcell"><p class="pnum">[X]</p><p class="pcap">orders checked and prepared with Teeinblue AI</p></div>
+<div class="pcell"><p class="pnum">[X] min → [Y] min</p><p class="pcap">to set up a campaign, by hand vs with Teeinblue AI (our test)</p></div>
+</div>
+</div>
+<p class="pcta"><a class="btn dark" href="https://apps.shopify.com/teeinblue" target="_blank" rel="noopener">Start selling custom products with Teeinblue AI</a></p>
+</div>
+</section>
+<style>
+.proof{padding:72px 0}
+.pgrid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);border:1px solid #e3e3e3;border-radius:16px;overflow:hidden}
+.pbig{padding:32px;display:flex;flex-direction:column;justify-content:center;border-right:1px solid #e3e3e3}
+.psmall{display:grid;grid-template-rows:repeat(3,auto)}
+.pcell{padding:18px 24px;border-bottom:1px solid #e3e3e3}.pcell:last-child{border-bottom:0}
+.pnum{margin:0;font-weight:700;color:#111;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
+.pnum.big{font-size:clamp(64px,9vw,120px);letter-spacing:-0.03em}
+.pcap{margin:6px 0 0;color:#666;font-size:15px}
+.pcta{margin:28px 0 0}.pcta .btn{text-align:center;line-height:1.3;padding-top:10px;padding-bottom:10px}
+@media (max-width:700px){.pgrid{grid-template-columns:1fr}.pbig{border-right:0;border-bottom:1px solid #e3e3e3}}
+</style>
+<script>
+(function(){
+var nums=[].slice.call(document.querySelectorAll('.pnum[data-to]')),done=false,still=window.matchMedia('(prefers-reduced-motion: reduce)');
+function fmt(el,v){var f=el.dataset.fmt,pre=el.dataset.pre||'';
+ if(f==='M+') return Math.round(v)+'M+'; if(f==='$M') return pre+'$'+Math.round(v)+'M'; return Math.round(v).toLocaleString('en-US');}
+function run(){ if(done) return; done=true; if(still.matches) return;
+ var t0=null; nums.forEach(function(el){el.textContent=fmt(el,0);});
+ function step(ts){ if(!t0)t0=ts; var k=Math.min(1,(ts-t0)/1400), e=1-Math.pow(1-k,3);
+  nums.forEach(function(el){el.textContent=fmt(el,e*(+el.dataset.to));}); if(k<1) requestAnimationFrame(step); }
+ requestAnimationFrame(step); }
+var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ run(); io.disconnect(); } }); },{threshold:0.4});
+io.observe(document.querySelector('.proof'));
+})();
+</script>
+
+<!-- WHERE IT WORKS (Klaviyo-style), right after the stats -->
+<section class="where" id="where">
+<div class="wrap">
+<p class="t h2" style="margin:0">Use Teeinblue AI where you already work</p>
+<p class="muted" style="max-width:560px">Use Teeinblue AI in the AI app you already use, right in your Teeinblue portal, or in your own tools.</p>
+<div class="wgrid">
+<div class="wcard"><div class="box wimg">Screenshot: Teeinblue AI working inside Claude</div><div class="wbody"><div class="wtitle"><p class="t h3" style="margin:0">Teeinblue in Claude</p></div><p class="muted" style="margin-top:6px">Connect Teeinblue to Claude and ask it to build campaigns, add mockups or check orders, right in your chat.</p><p style="margin:14px 0 0;font-size:14px;font-weight:600">Connect →</p></div></div>
+<div class="wcard"><div class="box wimg">Screenshot: Teeinblue inside ChatGPT</div><div class="wbody"><div class="wtitle"><p class="t h3" style="margin:0">Teeinblue in ChatGPT</p></div><p class="muted" style="margin-top:6px">Work on your campaigns and orders from ChatGPT, without switching apps.</p><p style="margin:14px 0 0;font-size:14px;font-weight:600">Connect →</p></div></div>
+<div class="wcard"><div class="box wimg">Screenshot: Teeinblue AI chat in the portal</div><div class="wbody"><div class="wtitle"><p class="t h3" style="margin:0">Teeinblue AI in your portal</p></div><p class="muted" style="margin-top:6px">Open the chat inside your Teeinblue portal and ask.</p><p style="margin:14px 0 0;font-size:14px;font-weight:600">Try it now →</p></div></div>
+<div class="wcard"><div class="box wimg">Visual: a seller’s own agent connected through MCP</div><div class="wbody"><div class="wtitle"><p class="t h3" style="margin:0">Teeinblue MCP server</p></div><p class="muted" style="margin-top:6px">Use it with your own skills and agents. Connect any AI tool that supports MCP to your Teeinblue account and build your own workflows.</p><p style="margin:14px 0 0;font-size:14px;font-weight:600">Read the help doc →</p></div></div>
+</div>
+</div>
+</section>
+<style>
+.where{padding:72px 0}
+.wgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:32px}
+.wcard{border:1px solid #e3e3e3;border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.wimg{border-radius:0;aspect-ratio:3/4;font-size:13px}
+.wbody{padding:20px 20px 22px;display:flex;flex-direction:column;flex:1}
+.wbody .muted{flex:1;font-size:15px}
+.wtitle{display:flex;align-items:center;gap:10px}
+.wtitle .h3{font-size:18px}
+@media (max-width:1024px){.wgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.wgrid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:6px}.wcard{flex:0 0 78%;scroll-snap-align:start}}
+</style>
+
+<!-- SUCCESS STORY WITH AI -->
+<section class="story">
+<div class="wrap">
+<div class="scard">
+<div class="box simg" data-picture-slot>Photo: the seller / their products</div>
+<div class="sbody">
+<p style="margin:0;font-size:13px;font-weight:600;color:#666;letter-spacing:.08em">SUCCESS STORY</p>
+<p class="squote">“[Seller quote: how Teeinblue AI changed the way they set up campaigns or handle orders.]”</p>
+<p style="margin:0;font-weight:700;color:#111">[Name]</p>
+<p class="muted" style="margin:2px 0 0">[Role], [Store]</p>
+<div class="sstats">
+<div><p class="pnum">[X]</p><p class="pcap">[result, e.g. campaigns set up per week]</p></div>
+<div><p class="pnum">[X]</p><p class="pcap">[result, e.g. hours saved]</p></div>
+</div>
+<p style="margin:24px 0 0;font-size:15px;font-weight:600">Read the story →</p>
+</div>
+</div>
+<p style="margin:24px 0 0;text-align:right"><a href="#" style="color:#111;font-weight:600;text-decoration:none">Read more case studies →</a></p>
+</div>
+</section>
+<style>
+.story{padding:72px 0}
+.scard{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);border:1px solid #e3e3e3;border-radius:20px;overflow:hidden}
+.simg{border-radius:0;min-height:420px}
+.sbody{padding:40px;display:flex;flex-direction:column;justify-content:center}
+.squote{margin:16px 0 24px;font-size:clamp(20px,2.2vw,28px);line-height:1.35;color:#111;font-weight:600}
+.sstats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px;padding-top:24px;border-top:1px solid #e3e3e3}
+@media (max-width:800px){.scard{grid-template-columns:1fr}.simg{min-height:240px}.sbody{padding:28px}}
+</style>
+
+<!-- ACTIONS (Gorgias-style) -->
+<section class="actions">
+<div class="wrap center">
+<p style="margin:0;font-size:13px;font-weight:600;color:#666;letter-spacing:.12em">ACTIONS</p>
+<p class="t h2" style="margin-top:14px">Consider yourself limitless.</p>
+<p class="muted" style="max-width:600px;margin:16px auto 0">Teeinblue AI can run 90+ actions in your account, from building artworks and campaigns to managing stores and getting orders ready.</p>
+</div>
+<div class="wrap"><div class="agrid">
+<button class="acard" data-title="Create &amp; edit artworks" data-desc="Builds a brand-new design from scratch, or changes an existing one: its name, size, layers or settings." data-prompt="Create a new 12×12 in artwork called &#x27;Custom Pet Portrait&#x27; with a photo layer and a name text layer."><span class="aic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></span><span class="atext"><span class="atitle">Create &amp; edit artworks</span><span class="asub">Text, photo and Clipart layers</span></span></button>
+<button class="acard" data-title="QA your designs" data-desc="Looks for errors and warnings in a design before it’s saved." data-prompt="Check my &#x27;Pet Portrait&#x27; artwork for problems."><span class="aic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg></span><span class="atext"><span class="atitle">QA your designs</span><span class="asub">Errors and warnings before saving</span></span></button>
+<button class="acard" data-title="Edit multiple artworks at once" data-desc="Changes layer settings (or the name/folder) across many designs at once, picking them by id or by what they contain. Previews the before/after first, and can be undone with the restore tool." data-prompt="Rename &#x27;Cat&#x27; to &#x27;Kitten&#x27; in the labels of all my &#x27;Pet&#x27; artworks."><span class="aic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="13" height="13" rx="2"/><path d="M4 16V5a1 1 0 0 1 1-1h11"/></svg></span><span class="atext"><span class="atitle">Edit multiple artworks at once</span><span class="asub">Many designs in one go</span></span></button>
+<button class="acard" data-title="Start a new campaign" data-desc="Creates a fresh, empty campaign ready to be built out." data-prompt="Create a new campaign called &#x27;Fall Pumpkin Mugs.&#x27;"><span class="aic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></span><span class="atext"><span class="atitle">Start a new campaign</span><span class="asub">Ready to build out</span></span></button>
+<button class="acard" data-title="Duplicate a campaign" data-desc="Clones an existing campaign as a starting point for a new one." data-prompt="Duplicate my &#x27;Christmas Sweater&#x27; campaign as a starting point for Easter."><span class="aic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M4 16V4h12"/></svg></span><span class="atext"><span class="atitle">Duplicate a campaign</span><span class="asub">Use one as a starting point</span></span></button>
+<button class="acard" data-title="Resize design to other print areas" data-desc="Puts an artwork onto printareas across many campaigns at once, and moves or resizes a design that’s already on the product." data-prompt="Put the &#x27;Retro Sunset&#x27; design onto the printarea on this mug."><span class="aic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M3 12h18M12 3l-3 3M12 3l3 3M12 21l-3-3M12 21l3-3M3 12l3-3M3 12l3 3M21 12l-3-3M21 12l-3 3"/></svg></span><span class="atext"><span class="atitle">Resize design to other print areas</span><span class="asub">One design, many products</span></span></button>
+<button class="acard" data-title="Add variants to multiple campaigns" data-desc="Adds a product&#x27;s variants (sizes/colors) to every campaign that already uses that product — all available variants, or only the ones you choose. Link them to a photo afterwards." data-prompt="Add the 3XL size of the classic t-shirt to all my campaigns that use it."><span class="aic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><path d="M16.5 13v7M13 16.5h7"/></svg></span><span class="atext"><span class="atitle">Add variants to multiple campaigns</span><span class="asub">New sizes or colors, everywhere</span></span></button>
+<button class="acard" data-title="Publish &amp; unpublish multiple campaigns" data-desc="Publishes a batch of campaigns to a store in one go, or takes many live campaigns down from a store." data-prompt="Publish all my draft Halloween campaigns to Etsy at once."><span class="aic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v4h16v-4"/></svg></span><span class="atext"><span class="atitle">Publish &amp; unpublish multiple campaigns</span><span class="asub">To a store, or off it, in one go</span></span></button>
+<button class="acard" data-title="Update live listings" data-desc="Syncs edits — title, tags, price, images, and more — to a store the campaigns are already published on, for one or many campaigns. You can leave out parts you don&#x27;t want to overwrite (for example, keep the store&#x27;s description)." data-prompt="Sync my new price and tags to the live store listings, but don&#x27;t touch the description."><span class="aic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14-4.5L4 9"/><path d="M4 4v5h5"/><path d="M4 13a8 8 0 0 0 14 4.5L20 15"/><path d="M20 20v-5h-5"/></svg></span><span class="atext"><span class="atitle">Update live listings</span><span class="asub">Title, tags, price, images</span></span></button>
+<button class="acard" data-title="Manage published campaigns on multiple stores" data-desc="Lists which connected stores carry a given campaign, and every store your account is connected to." data-prompt="Which stores is my &#x27;Retro Sunset Tees&#x27; campaign live on?"><span class="aic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9l1-5h14l1 5"/><path d="M4 9h16v11H4z"/><path d="M10 20v-5h4v5"/></svg></span><span class="atext"><span class="atitle">Manage published campaigns on multiple stores</span><span class="asub">See which stores carry each campaign</span></span></button>
+<button class="acard" data-title="Browse &amp; inspect orders" data-desc="Search orders by store, status, or date, or pull full detail — pricing, customer, shipping, and each item&#x27;s design — on one." data-prompt="Show me pending orders from last week, then pull up order #10493."><span class="aic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></span><span class="atext"><span class="atitle">Browse &amp; inspect orders</span><span class="asub">By store, status or date</span></span></button>
+<button class="acard" data-title="Re-render a design" data-desc="Regenerates one design that failed to render, or a batch of them, and can bump each to its artwork&#x27;s latest version." data-prompt="Regenerate all failed designs from this week using the latest artwork."><span class="aic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg></span><span class="atext"><span class="atitle">Re-render a design</span><span class="asub">Failed designs, one or many</span></span></button>
+</div><div class="afoot"><p style="margin:0"><span class="afnum">90+</span> actions Teeinblue AI can run in your account.</p><a href="https://support.teeinblue.com/en/article/ai-assistant-mcp-19od9li/" class="aflink">Read the help doc ↗</a></div></div>
+</section>
+<style>
+.actions{padding:72px 0}
+.agrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:56px}
+.acard{display:flex;flex-direction:column;justify-content:space-between;gap:36px;width:100%;min-height:220px;text-align:left;font:inherit;background:#fff;border:1px solid #ececec;border-radius:20px;padding:32px;cursor:pointer}
+.acard:hover{border-color:#bbb}
+.aic{display:inline-flex;width:44px;height:44px;border:1px solid #e2e2e2;border-radius:10px;align-items:center;justify-content:center}
+.atitle{display:block;margin:0;font-size:22px;line-height:1.2;font-weight:500;letter-spacing:-0.01em;color:#111}
+.asub{display:block;margin:8px 0 0;font-size:15px;line-height:1.4;color:#6b6b6b}
+.afoot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:56px;padding-top:32px;border-top:1px solid #e6e6e6;color:#555;font-size:16px}
+.afnum{font-size:32px;font-weight:500;color:#111;margin-right:8px;vertical-align:-3px}
+.aflink{color:#111;text-decoration:none;font-weight:500}
+@media (max-width:1100px){.agrid{grid-template-columns:repeat(2,minmax(0,1fr))}.acard{min-height:190px;padding:26px}}
+@media (max-width:520px){.agrid{gap:12px}.acard{min-height:0;padding:20px;gap:20px}.atitle{font-size:19px}}
+</style>
+
+
+
+<!-- TRUST & SAFETY (Notion order, editorial split layout, no icons) -->
+<section class="trust">
+<div class="wrap center"><p style="margin:0;font-size:13px;font-weight:600;color:#666;letter-spacing:.12em">TRUST &amp; SAFETY</p><p class="t h2" style="margin:14px 0 0">AI does the work. You stay in control.</p></div>
+<div class="wrap"><div class="cgrid"><div class="ccol"><div class="box cimg">Visual: preview of the artwork + mockups in the chat</div><p class="ctitle2">Preview your personalized products before they go live</p><p class="csub2">See the artwork and product mockups Teeinblue AI made before anything reaches your store.</p></div><div class="ccol"><div class="box cimg">Visual: the same campaign open in the Teeinblue editor</div><p class="ctitle2">Fine-tune it anytime in Teeinblue</p><p class="csub2">Everything Teeinblue AI builds is a regular campaign in your Teeinblue portal. Open it in the editor and adjust whatever you like.</p></div><div class="ccol"><div class="box cimg">Visual: the publish step [after approval step is confirmed]</div><p class="ctitle2">You decide what gets published</p><p class="csub2">[Confirm: is there an approval step before it publishes?]</p></div></div></div>
+<div class="wrap tsplit">
+<div class="tleft">
+<p class="t h2" style="margin:0">Built to keep your store and data safe.</p>
+<p class="muted" style="margin-top:14px">Your data stays yours. You decide who gets access.</p>
+<p style="margin:20px 0 0"><a href="#" style="color:#111;font-weight:600;text-decoration:none">Learn more about security →</a></p>
+</div>
+<div class="tgrid"><div class="titem"><p class="ttitle">You decide who gets access</p><p class="tsub">Only the store Owner can connect Teeinblue AI. Staff need a token from the Owner.</p></div><div class="titem"><p class="ttitle">No training on your data</p><p class="tsub">Your store data is never used to train AI, by us or by the AI providers we work with.</p></div><div class="titem"><p class="ttitle">Zero data retention</p><p class="tsub">AI providers don’t keep your data. Nothing is stored on their side.</p></div><div class="titem tcert"><p class="ttitle">Security standards</p><p class="tsub">We’re working toward SOC 2 and GDPR compliance. [Update when certified]</p><div class="certrow"><div class="cert"><div class="box certimg">Badge: SOC 2 (real file, once certified)</div><p class="certname">SOC 2</p></div><div class="cert"><div class="box certimg">Badge: GDPR (real file)</div><p class="certname">GDPR</p></div></div></div></div>
+</div>
+</section>
+<style>
+.trust{padding:88px 0}
+.cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:48px}
+.cimg{aspect-ratio:4/3;border-radius:16px;font-size:13px}
+.ctitle2{margin:20px 0 0;font-size:20px;line-height:1.3;font-weight:600;color:#111}
+.csub2{margin:8px 0 0;font-size:15px;line-height:1.55;color:#5f5f5f}
+@media (max-width:900px){.cgrid{grid-template-columns:1fr;gap:36px}.cimg{aspect-ratio:16/9}}
+.trust .tsplit{margin-top:96px}
+.tsplit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:64px;align-items:start}
+.tgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}
+.titem{padding:24px 0 28px;border-top:1px solid #e3e3e3}
+.ttitle{margin:0;font-size:19px;line-height:1.3;font-weight:600;color:#111}
+.tsub{margin:8px 0 0;font-size:15px;line-height:1.55;color:#5f5f5f}
+.tnote{margin:16px 0 0;font-size:13px;color:#999}
+.certrow{display:grid;grid-template-columns:repeat(2,120px);gap:20px;margin-top:20px}
+.certimg{aspect-ratio:1/1;border-radius:4px;font-size:13px;text-align:center;padding:12px}
+.certname{margin:14px 0 0;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14px;color:#111;letter-spacing:.02em}
+@media (max-width:560px){.certrow{grid-template-columns:repeat(2,minmax(0,120px));gap:14px}}
+@media (max-width:900px){.tsplit{grid-template-columns:1fr;gap:32px}}
+@media (max-width:560px){.tgrid{grid-template-columns:1fr}}
+</style>
+
+<div class="amodal" id="amodal" hidden>
+<div class="aback" data-close></div>
+<div class="abox" role="dialog" aria-modal="true" aria-labelledby="am-title">
+<div class="ahead"><p class="t h3" id="am-title" style="margin:0"></p><button class="aclose" data-close aria-label="Close">×</button></div>
+<p class="muted" id="am-desc" style="margin:8px 0 0"></p>
+<div class="apanel"><p class="alabel">Example prompt</p><div class="aprompt" id="am-prompt"></div></div>
+</div>
+</div>
+<style>
+.amodal[hidden]{display:none}
+.amodal{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:24px}
+.aback{position:absolute;inset:0;background:rgba(0,0,0,.35)}
+.abox{position:relative;width:min(560px,100%);background:#fff;border-radius:18px;padding:24px;box-shadow:0 24px 60px rgba(0,0,0,.25)}
+.ahead{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.aclose{width:36px;height:36px;border:0;background:none;font-size:26px;line-height:1;cursor:pointer;color:#333}
+.apanel{margin-top:18px;border:1px solid #e3e3e3;border-radius:12px;padding:16px;background:#fafafa}
+.alabel{margin:0 0 8px;font-size:13px;font-weight:700;color:#666}
+.aprompt{background:#fff;border:1px solid #ddd;border-radius:10px;padding:12px 14px;font-size:15px;color:#222}
+</style>
+<script>
+(function(){
+var m=document.getElementById('amodal'),last=null;
+function open(c){ last=c; document.getElementById('am-title').textContent=c.dataset.title.replace('&amp;','&'); document.getElementById('am-desc').textContent=c.dataset.desc; document.getElementById('am-prompt').textContent='\u201c'+c.dataset.prompt+'\u201d'; m.hidden=false; m.querySelector('.aclose').focus(); }
+function close(){ m.hidden=true; if(last) last.focus(); }
+document.querySelectorAll('.acard').forEach(function(c){ c.addEventListener('click',function(){open(c);}); });
+m.querySelectorAll('[data-close]').forEach(function(x){ x.addEventListener('click',close); });
+document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&!m.hidden) close(); });
+})();
+</script>
+
+<!-- WHAT'S NEW / CHANGELOG (Shopify Sidekick-style dated list) -->
+<section class="changelog">
+<div class="wrap">
+<div class="chead"><p class="t h2" style="margin:0">Teeinblue AI keeps getting better</p></div>
+<div class="clist"><div class="crow"><p class="cdate">[DATE]</p><div><p class="ctitle">Teeinblue AI chat in your portal</p><p class="csub">Open the chat inside Teeinblue and ask, no extra app needed.</p></div></div><div class="crow"><p class="cdate">[DATE]</p><div><p class="ctitle">Teeinblue in Claude’s connector directory</p><p class="csub">Store Owners can connect Teeinblue to Claude straight from the Connectors Directory.</p></div></div><div class="crow"><p class="cdate">[DATE]</p><div><p class="ctitle">Add or remove variants across many campaigns</p><p class="csub">Add a new size to every campaign that uses a product, or remove sizes to stay under Shopify’s variant limit.</p></div></div></div>
+</div>
+</section>
+<style>
+.changelog{padding:72px 0}
+.chead{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px}
+.clink{color:#111;font-weight:600;text-decoration:none}
+.clist{margin-top:32px;border-top:1px solid #e6e6e6}
+.crow{display:grid;grid-template-columns:180px minmax(0,1fr);gap:24px;padding:24px 0;border-bottom:1px solid #e6e6e6}
+.cdate{margin:0;font-size:14px;font-weight:600;color:#888;letter-spacing:.04em}
+.ctitle{margin:0;font-size:20px;font-weight:600;color:#111}
+.csub{margin:6px 0 0;color:#666;font-size:15px}
+@media (max-width:600px){.crow{grid-template-columns:1fr;gap:6px}}
+</style>
+
+<!-- 09 FAQ -->
+<section>
+<div class="wrap row" style="margin-top:0;align-items:flex-start">
+<div style="flex:1 1 280px"><p class="t h2">Frequently asked questions</p><p class="muted" style="margin-top:12px">Can’t find your answer here?</p><p style="margin:6px 0 0"><a href="https://support.teeinblue.com/en/article/ai-assistant-mcp-19od9li/" style="color:#111;font-weight:600;text-decoration:none">Read the full Teeinblue AI guide →</a></p></div>
+<div style="flex:2 1 420px">
+<details open><summary>What is Teeinblue AI?</summary><p class="muted">The AI built into Teeinblue. Chat with it in the app or connect it to Claude, and it sets up personalized product campaigns for you.</p></details>
+<details><summary>How is it different from using ChatGPT or Claude on its own?</summary><p class="muted">A general AI chat can’t open your Teeinblue account. Teeinblue AI works on your real campaigns, Clipart, products and orders.</p></details>
+<details><summary>Can I edit what Teeinblue AI makes?</summary><p class="muted">Yes. It builds normal Teeinblue campaigns that you can open and edit in the editor.</p></details>
+<details><summary>What can’t Teeinblue AI do yet?</summary><p class="muted">It works with Artwork 2.0 only, and it can’t create new product bases, upload fonts or copy campaigns between accounts. [Check the list and wording with dev.]</p></details>
+<details><summary>Is my store data used to train AI?</summary><p class="muted">[Official answer from the dev team]</p></details>
+<details><summary>How do I get started?</summary><p class="muted">[Steps + link to the help center article]</p></details>
+</div>
+</div>
+</section>
+
+<!-- 10 CTA -->
+<section class="alt">
+<div class="wrap center">
+<p class="t h2">Set up your next personalized campaign with Teeinblue AI</p>
+<p style="margin-top:24px"><a class="btn dark" href="https://portal.teeinblue.com" target="_blank" rel="noopener">Try Teeinblue AI</a></p>
+</div>
+</section>
+
+</body>
+</html>
